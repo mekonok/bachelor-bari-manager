@@ -1,0 +1,1 @@
+# bachelor-bari-manager
